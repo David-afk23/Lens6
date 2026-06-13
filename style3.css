@@ -1,0 +1,85 @@
+/* Общие настройки */
+body {
+    background-color: #eef1f5; /* Светлый, современный фон */
+    margin: 0;
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Популярный шрифт */
+    color: #333;
+}
+
+ .nav-link {
+        text-decoration: none;
+        color: #555;
+        margin-left: 20px;
+        font-weight: 900;
+        transition: color 0.3s;
+    }
+
+    .nav-link:hover {
+        color: #007bff;
+    }
+
+    .header-content {
+        width: 90%;
+        margin: 0 auto;
+    }
+.gallery-title {
+    text-align: center;
+    font-size: 2.5em;
+    margin-bottom: 40px;
+    color: #2c3e50;
+    font-weight: 900;
+}
+
+/* Контейнер галереи */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Чуть шире колонки */
+    gap: 25px; /* Увеличенный отступ */
+    max-width: 1300px; /* Чуть шире максимальная ширина */
+}
+
+/* Карточка элемента */
+.gallery-item {
+    background: #fff;
+    border-radius: 15px; /* Более мягкие углы */
+    overflow: hidden;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.08); /* Мягкая, но заметная тень */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Плавные переходы */
+    cursor: pointer; /* Для обозначения интерактивности */
+}
+
+/* Эффект увеличения при наведении */
+.gallery-item:hover {
+    transform: translateY(-8px); /* Заметнее подъем */
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15); /* Заметнее тень */
+}
+
+/* Настройка самих изображений и гифок */
+.gallery-item img {
+    width: 100%;
+    height: 220px; /* Чуть выше картинки */
+    object-fit: cover;
+    display: block;
+    border-bottom: 1px solid #eee; /* Разделитель между изображением и подписью */
+}
+
+/* Подпись под фото */
+.caption {
+    padding: 18px; /* Чуть больше отступ */
+    text-align: center;
+    font-weight: 600; /* Полужирный */
+    color: #444;
+    font-size: 1.1em;
+}
+
+ footer {
+       position: fixed;
+        height: 50px;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        text-align: center;
+        background: #333;
+        color: white;
+    }

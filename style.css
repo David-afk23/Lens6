@@ -1,0 +1,144 @@
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+        background-color: #f0f2f5;
+        color: #333;
+    }
+
+    .header-content {
+        height: 7vh;
+        width: 90%;
+        margin: 0 auto;
+    }
+
+
+    .btn-upload {
+        margin: 50px 0 0 0;
+    }
+
+    .nav-link {
+        text-decoration: none;
+        color: #555;
+        margin-left: 20px;
+        font-weight: 700;
+        transition: color 0.3s;
+    }
+
+    .nav-link:hover {
+        color: #007bff;
+    }
+
+    /* Hero СЃРµРєС†РёСЏ */
+    .hero {
+        background: linear-gradient(135deg, #007bff 0%, #00d4ff 100%);
+        color: white;
+        text-align: center;
+        padding: 80px 20px;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+        margin-bottom: 15px;
+    }
+
+    .btn-upload {
+        background-color: #ffffff;
+        color: #007bff;
+        padding: 15px 30px;
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 1.1rem;
+        cursor: pointer;
+        transition: transform 0.2s, box-shadow 0.2s;
+        display: inline-block;
+        border: none;
+    }
+
+    .btn-upload:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    /* РўР°Р±Р»РёС‡РЅР°СЏ РіР°Р»РµСЂРµСЏ */
+    .gallery-section {
+        height: 100vh;
+        padding: 50px 5%;
+        text-align: center;
+    }
+
+    .gallery-title {
+        margin-bottom: 30px;
+        font-size: 1.8rem;
+    }
+
+    .gallery-table {
+        width: 100%;
+        margin: 0 auto;
+        border-collapse: collapse;
+    }
+
+    .gallery-table td {
+        padding: 12px;
+        vertical-align: top;
+    }
+
+    .photo-card {
+        background: white;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        transition: transform 0.3s;
+        height: 100%;
+    }
+
+    .photo-card:hover {
+        transform: scale(1.02);
+    }
+
+    .photo-card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        display: block;
+    }
+
+    .photo-info {
+        padding: 15px;
+    }
+
+    .photo-info h3 {
+        font-size: 1rem;
+        margin-bottom: 5px;
+    }
+
+    .photo-info p {
+        font-size: 0.85rem;
+        color: #777;
+    }
+
+    footer {
+        position: fixed;
+      height: 50px;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        text-align: center;
+        background: #333;
+        color: white;
+    }
+
+    #file-input {
+        display: none;
+}
+
+.logotip{
+   position: fixed;
+   float: left;
+}

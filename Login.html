@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход и Регистрация (CSS Only) со ссылками</title>
+    <link rel="stylesheet" href="style4.css">
+</head>
+<body>
+
+    <nav class="main-nav">
+        <table class="header-content" width="90%" align="center">
+            <tr>
+                <td align="center">
+                    <nav class="main-nav">
+                     <a href="home.html" class="nav-link">Главная</a>
+                    <a href="Gallery.html" class="nav-link">Галерея</a>
+                    <a href="Popular.html" class="nav-link">Популярное</a>
+                </td>
+            </tr>
+        </table>
+    </nav>
+    <tr>
+<td width="50%">
+    <div class="container">
+        <!-- Скрытые радио-кнопки для переключения вкладок -->
+        <input type="radio" id="tab-login" name="tab-group" checked>
+        <input type="radio" id="tab-register" name="tab-group">
+
+        <div class="form-toggle">
+            <!-- Заголовки, которые будут выглядеть как кнопки и переключать формы -->
+            <label for="tab-login" class="toggle-btn">Вход</label>
+            <label for="tab-register" class="toggle-btn">Регистрация</label>
+        </div>
+
+        <div class="form-content">
+            <!-- Форма входа -->
+            <div id="login-form" class="form-box">
+                <h2>Вход</h2>
+                <form action="#" method="POST">
+                    <div class="input-group">
+                        <label for="login-username">Имя пользователя или Email</label>
+                        <input type="text" id="login-username" name="username_email" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="login-password">Пароль</label>
+                        <input type="password" name="password" required>
+                    </div>
+                    <button type="submit" class="submit-btn">Войти</button>
+                    <!-- Ссылка "Забыли пароль?" -->
+                    <a href="/forgot-password" class="link-secondary">Забыли пароль?</a>
+                </form>
+            </div>
+
+            <!-- Форма регистрации -->
+            <div id="register-form" class="form-box">
+                <h2>Регистрация</h2>
+                <form action="#">
+                    <div class="input-group">
+                        <label for="register-username">Имя пользователя</label>
+                        <input type="text" name="username" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="register-email">Email</label>
+                        <input type="email" name="email" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="register-password">Пароль</label>
+                        <input type="password" name="password" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="register-confirm-password">Подтвердите пароль</label>
+                        <input type="password" name="confirm_password" required>
+                    </div>
+                    <button type="submit" class="submit-btn">Зарегистрироваться</button>
+                    <!-- Ссылки на условия и политику конфиденциальности -->
+                    <p class="policy-links">
+                        Регистрируясь, вы соглашаетесь с
+                        <a href="file:///G:/курсовая/Сайт/Условия%20пользования.txt" class="link-secondary">Условиями использования</a> и
+                        <a href="file:///G:/курсовая/Сайт/Политика%20конфиденциальности.txt" class="link-secondary">Политикой конфиденциальности</a>.
+                    </p>
+                </form>
+            </div>
+        </div>
+        </td>
+    </div>
+    </tr>
+</body>
+</html>
